@@ -1,0 +1,23 @@
+{
+  "name": "website-product-extractor",
+  "version": "2.0.0",
+  "description": "Advanced website product name extraction with high accuracy",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "node app.js --verbose",
+    "test": "node test-simple.js"
+  },
+  "dependencies": {
+    "xlsx": "^0.18.5",
+    "axios": "^1.4.0",
+    "cheerio": "^1.0.0-rc.12"
+  },
+  "keywords": [
+    "web-scraping",
+    "excel",
+    "product-extraction"
+  ],
+  "author": "",
+  "license": "MIT"
+}
